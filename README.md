@@ -1,1 +1,9 @@
 # is120-hw11-Holden-Millett
+Q1
+If we were to make more than one API call that could overload the website that we are calling from. If they have a strict limit on how much you can access their API, calling it multiple times every time you run your code could cause you to hit that limit really quickly. Hitting that limit or overloading their capacity to send the information you are requesting could result in your page functionality completely failing. For the API developers, if you call enough API's that you overwhelm them it completely prohibits their ability to provide the API service to their customers.
+
+Q2
+In this particular scenario, if someone is saving their favorite colors. Maybe the colors that they want to use on a future project, it is very useful to be able to access those save colors later. Otherwise, the second the page refreshes or you quit out of that tab, you would lose those colors you had found. There are so many instances where local storage is useful. Saving your default settings for a website, for example, could be really convenient. Otherwise you would have to adjust those settings to your liking every time you open up that website.
+
+Q3
+I think (I could be very wrong) that my code should still run fine if the API no longer returns those values. The second that someone chooses a favorite color, it is stored in local storage. So even if the API now stopped working, in theory their favorite colors section would still be drawing from that locally stored information and run just fine. The only thing that would break is that no new colors would be displayed for the user to add to their favorites if they wanted.
